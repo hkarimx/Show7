@@ -1,0 +1,25 @@
+.carousel-row {
+    margin: 2rem 0;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-left: 10px;
+    border-left: 4px solid var(--primary);
+}
+
+.carousel-viewport {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 20px;
+    /* Hide scrollbar potentially or give space */
+    scroll-behavior: smooth;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+    padding: 0 10px;
+    width: max-content;
+}

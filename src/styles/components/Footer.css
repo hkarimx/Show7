@@ -1,0 +1,71 @@
+.footer {
+    background-color: var(--card-bg);
+    border-top: 1px solid var(--border-color);
+    padding: 1.5rem 0;
+    margin-top: 4rem;
+    font-size: 0.9rem;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.footer-content.compact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+.footer-left .brand {
+    color: var(--primary);
+    font-size: 1.5rem;
+    margin: 0;
+    font-weight: 800;
+}
+
+.footer-center {
+    color: var(--text-color);
+    opacity: 0.6;
+    text-align: center;
+    flex: 1;
+
+}
+
+.footer-center p {
+    margin: 0;
+}
+
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-color);
+    opacity: 0.8;
+}
+
+.tmdb-link {
+    color: #01b4e4;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.tmdb-link:hover {
+    text-decoration: underline;
+    color: var(--primary);
+}
+
+@media (max-width: 600px) {
+    .footer-content.compact {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .footer-center {
+        order: 2;
+    }
+
+    .footer-right {
+        order: 1;
+    }
+}

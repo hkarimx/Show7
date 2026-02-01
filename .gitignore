@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+out/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache / temp
+.npm
+.cache
+.eslintcache
+*.tgz
+.yarn-integrity
+.pids
+*.pid
+*.pid.lock
+
+# IDE / Editors
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Framework leftovers (safe to ignore)
+.next
+.nuxt
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+coverage/
+.nyc_output
+
+# Misc
+jspm_packages/
+typings/
+bower_components/
+.lock-wscript

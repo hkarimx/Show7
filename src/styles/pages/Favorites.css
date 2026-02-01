@@ -1,0 +1,19 @@
+.favorites-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.clear-btn {
+    background: var(--secondary);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 4rem;
+    color: #888;
+}
