@@ -4,7 +4,7 @@ Show7 is a modern streaming discovery platform built with React and Vite. It lev
 
 ## 🔗 Live Demo
 
-[View Live Demo](#) *(Link coming soon)*
+[View Live Demo](https://697f9399388a2b01c6648571--show7.netlify.app/)
 
 ## 🚀 Features
 
